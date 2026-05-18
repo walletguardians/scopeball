@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/policy-engine",
+    "crates/policy-engine-wasm",
+    "crates/policy-builder",
+    "crates/policy-builder-wasm",
+    "crates/integration-tests",
+    "crates/adapters/abi-resolver",
+    "crates/adapters/sign-resolver",
+    "crates/adapters/request-router",
+    "crates/adapters/mappers",
+    "adapter-debug-dashboard",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
